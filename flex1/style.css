@@ -1,8 +1,11 @@
+/* Global reset to ensure consistent spacing across different browsers */
 *{
   margin:0;
   padding:0;
   box-sizing: border-box;
 }
+
+/* Navigation bar styling using Flexbox for alignment and spacing */
 nav{
   display:flex;
   flex-wrap: wrap;
@@ -11,45 +14,68 @@ nav{
   align-items: center;
   padding:7px;
 }
+
+/* Styling for the list items inside the navigation menu */
 nav ul{
   width:200px;
   display:flex;
   list-style: none;
   justify-content: space-around;
 }
+
+/* Padding for search input fields */
 input{
   padding:4px;
 }
+
+/* Main content container using Flexbox to align sections side-by-side */
 div{
   display: flex;
   margin:15px 50px;
   font-size:1rem;
 }
-main h2,h1{
+
+/* Center aligning headings within the main content */
+main h2, h1{
   text-align: center;
 }
+
+/* Spacing for smaller headings */
 h5{
   margin:0 100px;
 }
+
+/* Main background color and overall padding */
 main{
   background-color: rgb(220, 23, 23);
   padding:30px;
 }
+
+/* Action button styling */
 button{
   margin-top: 20px;
   background-color: rgb(135, 168, 168);
+  padding: 5px 10px;
+  border: none;
+  cursor: pointer;
 }
+
+/* Ensuring images within sections don't overflow their containers */
 section img{
-  width:80%
+  width:80%;
+  display: block;
+  margin: 0 auto;
 }
+
+/* Responsive design: Stack elements vertically on smaller screens (max 600px) */
 @media screen and (max-width:600px){
  div{
   flex-direction: column;
  }
  section img{
   width:100%;
- }main{
-  background-color: rgb(220, 23, 23);
-  padding:2px;
-}
+ }
+ main{
+  padding:10px;
+ }
 }

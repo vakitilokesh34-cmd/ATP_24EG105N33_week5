@@ -1,15 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Basic meta settings -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+  <title>Grade Report Table</title>
+  <!-- Link to the VAT styling sheet -->
   <link rel="stylesheet" href="vat.css">
 </head>
 <body>
+  <!-- This table demonstrates complex cell merging using both rowspan and colspan -->
   <table>
     <thead>
       <tr>
+        <!-- colspan="2" merges the first two columns for the "Subject" header -->
         <th colspan="2">Subject</th>
         <th>John Doe</th>
         <th>Miriam Luther</th>
@@ -17,6 +21,7 @@
     </thead>
     <tbody>
       <tr>
+        <!-- rowspan="2" allows the subject name to span across the 'Practical' and 'Theory' rows -->
         <td rowspan="2">Biology</td>
         <td>Practical</td>
         <td>A</td>
@@ -28,6 +33,7 @@
         <td>A</td>
       </tr>
       <tr>
+        <!-- Rowspan for Chemistry -->
         <td rowspan="2">Chemistry</td>
         <td>Practical</td>
         <td>B</td>
@@ -39,6 +45,7 @@
         <td>C+</td>
       </tr>
       <tr>
+        <!-- Rowspan for Physics -->
         <td rowspan="2">Physics</td>
         <td>Practical</td>
         <td>A</td>

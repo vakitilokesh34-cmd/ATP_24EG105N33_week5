@@ -1,47 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Character set and responsive viewport settings -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+  <title>Basic Table Structure</title>
+  <!-- External stylesheet for table borders and spacing -->
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <!-- A standard HTML table with merged headers -->
   <table>
     <thead>
      <tr>
-      <td  colspan="4">TITLE</td></tr> 
-     <tr ><td colspan="2">subtitle</td>
-    <td colspan="2">subtitle</td></tr>
+      <!-- colspan="4" merges four columns into one wide title cell -->
+      <td colspan="4">MAIN TABLE TITLE</td>
+     </tr> 
+     <tr>
+      <!-- subtitle cells that span two columns each -->
+      <td colspan="2">Left Subtitle</td>
+      <td colspan="2">Right Subtitle</td>
+     </tr>
     </thead>
     <tbody>
+      <!-- Regular data rows with four columns each -->
       <tr>
-        <td>1 item</td>
-        <td>123</td>
-        <td>1 item</td>
-        <td>123</td>
+        <td>Item A1</td>
+        <td>Value 1</td>
+        <td>Item B1</td>
+        <td>Value 2</td>
       </tr>
        <tr>
-        <td>1 item</td>
-        <td>123</td>
-        <td>1 item</td>
-        <td>123</td>
+        <td>Item A2</td>
+        <td>Value 3</td>
+        <td>Item B2</td>
+        <td>Value 4</td>
       </tr>
        <tr>
-        <td>1 item</td>
-        <td>123</td>
-        <td>1 item</td>
-        <td>123</td>
+        <td>Item A3</td>
+        <td>Value 5</td>
+        <td>Item B3</td>
+        <td>Value 6</td>
       </tr>
        <tr>
-        <td>1 item</td>
-        <td>123</td>
-        <td>1 item</td>
-        <td>123</td>
+        <td>Item A4</td>
+        <td>Value 7</td>
+        <td>Item B4</td>
+        <td>Value 8</td>
       </tr>
+      <!-- Footer-like row with merged cells again -->
       <tr>
-        <td colspan="2">sub subtitle</td>
-        <td colspan="2">sub subtitle</td>
+        <td colspan="2">Total Category A</td>
+        <td colspan="2">Total Category B</td>
       </tr>
     </tbody>
   </table>

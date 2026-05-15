@@ -1,27 +1,34 @@
+/* The main container for the card layout */
 .parent{
   width:900px;
-  display:flex;
-  justify-content: space-around;
-  margin:auto;
-  gap:10px;
-  margin-top: 100px;
+  display:flex; /* Enable Flexbox for horizontal alignment of cards */
+  justify-content: space-around; /* Distribute cards evenly with space around them */
+  margin:auto; /* Center the container on the page */
+  gap:10px; /* Add spacing between individual cards */
+  margin-top: 100px; /* Add top margin for better positioning */
   border-radius: 20px;
 }
+/* Base styling for images within the cards */
 img{
-  width:250px;
+  width:250px; /* Set a fixed width to keep card sizes consistent */
 }
+/* Individual card styling */
 .child{
-  box-shadow: 1px 1px 15px grey;
+  box-shadow: 1px 1px 15px grey; /* Add a soft shadow for a premium 'raised' look */
   padding:10px;
-  border-radius: 10px;
-  text-align: center;
+  border-radius: 10px; /* Rounded corners for the card */
+  text-align: center; /* Center align text content */
 }
+/* Distinctive styling for the H2 titles within cards */
 h2{
   width:180px;
-  padding:px;
-  height:30px;
-  border-radius: 100px;
+  padding: 5px 0;
+  height:40px;
+  border-radius: 100px; /* Pill-shaped background */
   text-align: center;
-  box-shadow:1px 1px 10px blue ;
-  margin-left: 40px;
+  box-shadow: 1px 1px 10px blue; /* Colored shadow for visual interest */
+  margin-left: 40px; /* Offset to center the pill manually */
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
